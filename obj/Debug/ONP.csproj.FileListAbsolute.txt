@@ -1,0 +1,7 @@
+C:\Users\adamr\Desktop\CsharpProj\ONP\bin\Debug\ONP.exe.config
+C:\Users\adamr\Desktop\CsharpProj\ONP\bin\Debug\ONP.exe
+C:\Users\adamr\Desktop\CsharpProj\ONP\bin\Debug\ONP.pdb
+C:\Users\adamr\Desktop\CsharpProj\ONP\obj\Debug\ONP.csproj.AssemblyReference.cache
+C:\Users\adamr\Desktop\CsharpProj\ONP\obj\Debug\ONP.csproj.CoreCompileInputs.cache
+C:\Users\adamr\Desktop\CsharpProj\ONP\obj\Debug\ONP.exe
+C:\Users\adamr\Desktop\CsharpProj\ONP\obj\Debug\ONP.pdb
